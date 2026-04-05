@@ -1,0 +1,39 @@
+# Node modules
+node_modules/
+npm-debug.log
+
+# Expo
+.expo/
+.expo-shared/
+dist/
+dist-ssr/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+*.apk
+*.aab
+*.ipa
+*.jks
+
+# Temporary
+*.tmp
+*.temp
+
+# Native modules
+android/
+ios/
