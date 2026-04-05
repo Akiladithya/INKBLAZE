@@ -1,70 +1,114 @@
-# Getting Started with Create React App
+📄 PDF Highlight & MCQ Generator
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+AI-powered application that:
 
-## Available Scripts
+Uploads a PDF
+Extracts important sentences
+Highlights them in the original PDF
+Generates MCQs from highlighted content
+Allows downloading the highlighted PDF
 
-In the project directory, you can run:
+Built using:
 
-### `npm start`
+React (Frontend)
+Python Flask (Backend)
+PyMuPDF (PDF highlighting)
+NLP + LLM (MCQ generation)
+🚀 Features
+📤 Upload PDF
+🧠 Extract important sentences
+✏️ Highlight important text
+❓ Generate MCQs
+📥 Download highlighted PDF
+⚡ Fast local processing
+🤖 AI-based summarization
+🏗️ Project Structure
+project-root
+│
+├── backend
+│   ├── main.py
+│   ├── highlight.py
+│   ├── mcq_generator.py
+│   └── requirements.txt
+│
+├── frontend
+│   ├── src
+│   ├── public
+│   └── package.json
+│
+└── README.md
+⚙️ Backend Setup (Flask)
+1. Navigate to backend
+cd backend
+2. Create virtual environment
+python -m venv venv
+3. Activate
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Windows
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+venv\Scripts\activate
 
-### `npm test`
+Mac/Linux
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+source venv/bin/activate
+4. Install dependencies
+pip install -r requirements.txt
+5. Run server
+python main.py
 
-### `npm run build`
+Server runs at:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+http://localhost:5000
+⚛️ Frontend Setup (React)
+1. Go to frontend
+cd frontend
+2. Install packages
+npm install
+3. Run
+npm start
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Frontend runs at:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+http://localhost:3000
+🔌 API Endpoints
+Upload + Highlight PDF
+POST /upload
 
-### `npm run eject`
+Returns:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+highlighted PDF
+extracted sentences
+MCQs
+Download highlighted PDF
+GET /download/<filename>
+🧪 Example Flow
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+1 Upload PDF
+2 Backend extracts key sentences
+3 Sentences highlighted in PDF
+4 MCQs generated
+5 Highlighted PDF returned
+6 User downloads file
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+🖼️ Output
+Highlighted PDF
+MCQ Questions
+Important Sentences
+📦 Requirements
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Python 3.9+
 
-## Learn More
+Libraries:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Flask
+PyMuPDF
+nltk
+scikit-learn
+ollama (optional)
+🎯 Future Improvements
+Chat with PDF
+Select text manually
+Export MCQs to PDF
+Cloud deployment
+User authentication
+Multiple PDF support
